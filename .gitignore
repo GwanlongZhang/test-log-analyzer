@@ -1,0 +1,5 @@
+*.o
+log_analyzer
+*.txt
+*.csv
+.DS_Store
